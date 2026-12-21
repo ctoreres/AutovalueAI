@@ -1,0 +1,5 @@
+brand,model,year_of_manufacture,kilometers_run_num,energy_capacity_cc,fuel_type,transmission
+Toyota,Corolla Cross,2022,25000,1800,"Hybrid, Octane",Automatic
+Toyota,Axio,2017,60000,1500,Octane,Automatic
+Honda,Vezel,2019,45000,1500,"Hybrid, Petrol",Automatic
+Mitsubishi,Xpander,2021,35000,1500,Petrol,Automatic
